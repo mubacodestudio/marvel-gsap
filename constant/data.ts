@@ -1,0 +1,92 @@
+export const moviesData = [
+  {
+    movieTitle: "Iron Man (2008)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/0/02/Iron_Man_%282008_film%29_poster.jpg",
+    videoId: "8ugaeA-nMTc",
+    releaseDate: "May 2, 2008",
+  },
+  {
+    movieTitle: "The Incredible Hulk (2008)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/f/f0/The_Incredible_Hulk_%28film%29_poster.jpg",
+    videoId: "xbqNb2PFKKA",
+    releaseDate: "June 13, 2008",
+  },
+  {
+    movieTitle: "Iron Man 2 (2010)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/e/ed/Iron_Man_2_poster.jpg",
+    videoId: "BoohRoVA9WQ",
+    releaseDate: "May 7, 2010",
+  },
+  {
+    movieTitle: "Thor (2011)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/9/95/Thor_%28film%29_poster.jpg",
+    videoId: "JOddp-nlNvQ",
+    releaseDate: "May 6, 2011",
+  },
+  {
+    movieTitle: "Captain America: The First Avenger (2011)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/3/37/Captain_America_The_First_Avenger_poster.jpg",
+    videoId: "JerVrbLldXw",
+    releaseDate: "July 22, 2011",
+  },
+  {
+    movieTitle: "The Avengers (2012)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/8/8a/The_Avengers_%282012_film%29_poster.jpg",
+    videoId: "eOrNdBpGMv8",
+    releaseDate: "May 4, 2012",
+  },
+  {
+    movieTitle: "Iron Man 3 (2013)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/1/19/Iron_Man_3_poster.jpg",
+    videoId: "Ke1Y3P9D0Bc",
+    releaseDate: "May 3, 2013",
+  },
+  {
+    movieTitle: "Thor: The Dark World (2013)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/7/7f/Thor_The_Dark_World_poster.jpg",
+    videoId: "npvJ9FTgZbM",
+    releaseDate: "November 8, 2013",
+  },
+  {
+    movieTitle: "Captain America: The Winter Soldier (2014)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/9/9e/Captain_America_The_Winter_Soldier_poster.jpg",
+    videoId: "7SlILk2WMTI",
+    releaseDate: "April 4, 2014",
+  },
+  {
+    movieTitle: "Guardians of the Galaxy (2014)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/3/33/Guardians_of_the_Galaxy_%28film%29_poster.jpg",
+    videoId: "d96cjJhvlMA",
+    releaseDate: "August 1, 2014",
+  },
+  {
+    movieTitle: "Avengers: Age of Ultron (2015)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/f/ff/Avengers_Age_of_Ultron_poster.jpg",
+    videoId: "tmeOjFno6Do",
+    releaseDate: "May 1, 2015",
+  },
+  {
+    movieTitle: "Ant-Man (2015)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/1/12/Ant-Man_%28film%29_poster.jpg",
+    videoId: "pWdKf3MneyI",
+    releaseDate: "July 17, 2015",
+  },
+  {
+    movieTitle: "Captain America: Civil War (2016)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/5/53/Captain_America_Civil_War_poster.jpg",
+    videoId: "dKrVegVI0Us",
+    releaseDate: "May 6, 2016",
+  },
+  {
+    movieTitle: "Doctor Strange (2016)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/a/a1/Doctor_Strange_%282016_film%29_poster.jpg",
+    videoId: "HSzx-zryEgM",
+    releaseDate: "November 4, 2016",
+  },
+  {
+    movieTitle: "Black Panther (2018)",
+    poster: "https://upload.wikimedia.org/wikipedia/en/d/d6/Black_Panther_%28film%29_poster.jpg",
+    videoId: "xjDjIWPwcPU",
+    releaseDate: "February 16, 2018",
+  },
+];
